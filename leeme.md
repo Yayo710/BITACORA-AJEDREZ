@@ -2,7 +2,7 @@
 
 En esta bitácora se registra _grosso modo_ los temas aplicados en cada día de forma teorica.
 
---
+---
 
 ### División
 
